@@ -8,9 +8,9 @@ Since modern Linux distributions block system-wide `pip` installations, you must
 
 ### 1. Setup Environment  
 ```bash  
-\# Create a virtual environment named '.venv'  
+# Create a virtual environment named '.venv'  
 python3 -m venv .venv  
-\# Activate the virtual environment  
+# Activate the virtual environment  
 source .venv/bin/activate
 ```
 _(Your terminal prompt should now start with (.venv))._
@@ -19,14 +19,14 @@ _(Your terminal prompt should now start with (.venv))._
 
 ```Bash
 
-\# Install the required Python packages  
+# Install the required Python packages  
 pip install customtkinter torch transformers
 ```
 ### 3\. Run the App
 
 ```Bash
 
-\# Start Titan AI Studio  
+# Start Titan AI Studio  
 python main.py
 ```
 **Note for Future Use:**
